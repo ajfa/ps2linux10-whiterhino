@@ -128,3 +128,7 @@ guest kernel needs), so everything is slow but works.
 
 GPL-3.0-or-later, the license of PCSX2 and WhiteRhino; see `LICENSE`. PS2 Linux,
 its discs and the PS2 BIOS are Sony's and are not part of this repository.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
